@@ -1,0 +1,7 @@
+{
+  "name": "Al-Faseeh Arabic Reader",
+  "description": "An advanced interactive Arabic reading application for non-native speakers, featuring high-quality TTS, contextual vocabulary tools, and comprehension assessments.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
